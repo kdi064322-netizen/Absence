@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تسجيل الغياب – ثانوية مولاي رشيد</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <h1>تسجيل الغياب</h1>
+  <div class="sub">الثانوية التأهيلية مولاي رشيد – أجلموس</div>
+
+  <div class="card grid">
+    <div><label>المستوى</label><select id="lvl"></select></div>
+    <div><label>القسم</label><select id="sec"></select></div>
+    <div><label>التاريخ</label><input type="date" id="date"></div>
+    <div><label>الحصة</label><select id="per"></select></div>
+    <div class="full"><label>اسم الأستاذ(ة) والمادة</label>
+      <input id="teacher" placeholder="مثال: الأستاذ أحمد – الرياضيات"></div>
+  </div>
+
+  <div class="card">
+    <div class="stat"><span id="cnt">…</span><span id="cntA"></span></div>
+    <div id="list"></div>
+    <div class="note">انقر على اسم التلميذ لتعليمه كغائب، وانقر مرة أخرى للإلغاء.</div>
+  </div>
+
+  <a id="send" class="btn" target="_blank" rel="noopener">إرسال للإدارة عبر واتساب</a>
+  <button class="btn sec" id="copy">نسخ الرسالة</button>
+  <div class="note" id="msg"></div>
+
+  <div class="card" style="margin-top:14px"><details>
+    <summary>الإعدادات</summary>
+    <div style="margin-top:10px">
+      <label>رقم واتساب الإدارة (مثال: 0612345678)</label>
+      <input id="phone" inputmode="tel" placeholder="0606991508">
+    </div>
+    <div style="margin-top:10px">
+      <label>لائحة تلاميذ القسم المختار (اسم في كل سطر)</label>
+      <textarea id="names"></textarea>
+      <button class="btn sec" id="saveNames">حفظ اللائحة</button>
+    </div>
+  </details></div>
+
+  <div class="card"><details>
+    <summary>سجل الغياب (على هذا الجهاز)</summary>
+    <div id="hist" style="margin-top:8px"></div>
+  </details></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
